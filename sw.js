@@ -1,5 +1,5 @@
 // Naikkan versi ini (ww-v2, ww-v3, ...) setiap kali index.html diubah.
-const CACHE = 'ww-v1';
+const CACHE = 'ww-v6';
 const FILES = ['./', './index.html', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
 
